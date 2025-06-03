@@ -17,7 +17,7 @@ const useFetch = <T>(fetchFunction: () => Promise<T>, autoFetch = true) => {
     }
   };
   const reset = () => {
-    setLoading(true);
+    setLoading(false);
     setData(null);
     setError(null);
   };
